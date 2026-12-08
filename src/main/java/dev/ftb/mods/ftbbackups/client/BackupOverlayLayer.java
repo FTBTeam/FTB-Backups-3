@@ -23,7 +23,7 @@ public enum BackupOverlayLayer implements GuiLayer {
 
     @Override
     public void render(GuiGraphicsExtractor guiGraphics, DeltaTracker deltaTracker) {
-        if (!FTBBackupsClientConfig.SHOW_OVERLAY.get() || BackupsClient.isDisabledOnThisServer()) {
+        if (!FTBBackupsClientConfig.SHOW_OVERLAY.get() || BackupsClient.isDisabledOnThisServer() || Minecraft.getInstance().options.hideGui) {
             return;
         }
 
