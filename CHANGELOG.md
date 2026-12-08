@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * The "Folder" and "Archive Plugin" server config settings are no longer available in the config edit GUI
   * They are still in the server config file, and editing the file directly is now the only way to change these values
 
+### Fixed
+* Fixed backup progress overlay still being shown if GUI is hidden (with F1)
+
 ## [21.1.5]
 
 ### Fixed
