@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 * Fixed backup progress overlay still being shown if GUI is hidden (with F1)
+* Fixed sending backup progress packets to clients which can't handle the packet crashing the dedicated server
 
 ## [26.1.2.3]
 
