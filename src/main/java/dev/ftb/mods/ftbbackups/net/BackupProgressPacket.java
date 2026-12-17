@@ -47,8 +47,9 @@ public record BackupProgressPacket(int current, int total) implements CustomPack
     private static List<ServerPlayer> getPlayersToNotify(MinecraftServer server) {
         return FTBBackupsServerConfig.NOTIFY_ADMINS_ONLY.get() ?
                 server.getPlayerList().getPlayers().stream()
-                        .filter(sp -> sp.hasPermissions(2) || server.isSingleplayerOwner(sp.getGameProfile()))
-                        .toList() :
+                        .filter(sp -> sp.connection.hasChannel(TYPE)
+                                && (sp.hasPermissions(2) || server.isSingleplayerOwner(sp.getGameProfile()))
+                        ).toList() :
                 server.getPlayerList().getPlayers();
     }
 
